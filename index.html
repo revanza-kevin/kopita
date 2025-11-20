@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Kita — Premium Coffee Experience</title>
+    <meta name="description" content="Kafe premium online. Nikmati kopi terbaik langsung dari rumah.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="assets/Cokelat Kuning Ilustrasi Melingkar Kopi Logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Video -->
+    <div class="video-background">
+        <video autoplay muted loop>
+            <source src="assets/coffee-bg.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    <!-- Audio -->
+    <audio id="coffee-sound" preload="auto">
+        <source src="assets/coffee-sound.mp3" type="audio/mpeg">
+    </audio>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <img src="assets/Cokelat Kuning Ilustrasi Melingkar Kopi Logo.png" alt="Logo Kopi Kita" class="logo">
+            <h1>Kopi Kita</h1>
+            <p>Tempat Ngopi Asik, Rasa Premium</p>
+            <!-- User Bar -->
+            <div class="user-bar">
+                <span id="greeting">Halo, Pelanggan!</span>
+                <!-- Wadah untuk tombol login/logout -->
+                <div class="user-actions">
+                    <button id="login-btn" class="auth-btn login-btn">Login</button>
+                    <button id="logout-btn" class="auth-btn logout-btn" style="display: none;">Logout</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- ... isi main ... -->
+         
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Setiap Cangkir, Cerita Berbeda</h2>
+                <p>Diracik dengan cinta, disajikan dengan senyuman.</p>
+            </div>
+        </section>
+        <!-- Stats -->
+        <section class="stats">
+            <div class="stat-box">
+                <h3 id="total-orders">0</h3>
+                <p>Total Pesanan</p>
+            </div>
+            <div class="stat-box">
+                <h3 id="best-seller">Belum Ada</h3>
+                <p>Terlaris</p>
+            </div>
+            <div class="stat-box">
+                <h3>5.0</h3>
+                <p>Rating</p>
+            </div>
+        </section>
+        <!-- Menu -->
+        <section class="menu-section">
+            <h2>Menu Pilihan</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">Semua</button>
+                <button class="filter-btn" data-category="coffee">Coffee</button>
+                <button class="filter-btn" data-category="drink">Minuman</button>
+                <button class="filter-btn" data-category="snack">Snack</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-category" data-category="coffee">
+                    <h3>Coffee</h3>
+                    <ul id="coffee-list"></ul>
+                </div>
+                <div class="menu-category" data-category="drink">
+                    <h3>Minuman</h3>
+                    <ul id="drink-list"></ul>
+                </div>
+                <div class="menu-category" data-category="snack">
+                    <h3>Snack</h3>
+                    <ul id="snack-list"></ul>
+                </div>
+            </div>
+        </section>
+        <!-- Cart -->
+        <section class="cart-section">
+            <h2>Keranjang Belanja</h2>
+            <div id="cart">
+                <ul id="cart-items"></ul>
+                <div class="cart-total">
+                    <p>Total: <span id="total">Rp 0</span></p>
+                    <p id="discount-info"></p>
+                </div>
+                <div class="cart-actions">
+                    <button id="checkout-btn">Checkout</button>
+                    <button id="pay-btn">Bayar Sekarang</button>
+                    <button id="clear-cart-btn">Hapus Semua</button>
+                    <button id="print-receipt-btn">Cetak Struk</button>
+                </div>
+            </div>
+        </section>
+        <!-- Reviews -->
+        <section class="reviews">
+            <h2>Ulasan Pelanggan</h2>
+            <div class="review-grid">
+                <div class="review-card">
+                    <p>"Kopi latte-nya enak banget! Gak nyangka bisa order online dan tetap enak."</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>- Andi</p>
+                </div>
+                <div class="review-card">
+                    <p>"Snacknya juga oke, kentang gorengnya gurih. Worth it banget!"</p>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>- Siti</p>
+                </div>
+            </div>
+        </section>
+        <!-- Location & Hours -->
+        <section class="location">
+            <h2>Alamat & Jam Buka</h2>
+            <div class="location-content">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.312324629756!2d106.8227483147686!3d-6.222830995493436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5311a7db07b03e5c!2sMonas%2C%20Jakarta!5e0!3m2!1sen!2sid!4v1600000000000" width="100%" height="300" frameborder="0" allowfullscreen></iframe>
+                <div class="hours">
+                    <p>Senin - Minggu: 07:00 - 22:00</p>
+                    <p>Telepon: 0812-3510-7263</p>
+                    <a href="https://wa.me/6281235107263" target="_blank" class="whatsapp-btn">Chat via WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Modals -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Siapa Nama Kamu?</h2>
+            <input type="text" id="username-input" placeholder="Masukkan nama kamu...">
+            <button id="save-login-btn">Simpan & Lanjut</button>
+        </div>
+    </div>
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-checkout">&times;</span>
+            <h2>Checkout</h2>
+            <input type="text" id="address-input" placeholder="Alamat lengkap kamu...">
+            <textarea id="note-input" placeholder="Catatan tambahan (opsional)"></textarea>
+            <button id="confirm-checkout-btn">Konfirmasi Pesanan</button>
+        </div>
+    </div>
+    <div id="qr-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-qr">&times;</span>
+            <h2>Scan QRIS untuk Pembayaran</h2>
+            <canvas id="qris-canvas"></canvas>
+            <p>Total: <span id="qr-total">Rp 0</span></p>
+            <p>Simpan gambar QRIS dan upload bukti transfer.</p>
+        </div>
+    </div>
+    <!-- Notification -->
+    <div id="notification">Item ditambahkan ke keranjang!</div>
+    <!-- Footer -->
+    <footer>
+        <button id="toggle-theme">🌙 Mode Gelap</button>
+        <button id="show-favorites-btn">⭐ Favorit</button>
+        <button id="ai-suggest-btn">🤖 Rekomendasi AI</button>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
